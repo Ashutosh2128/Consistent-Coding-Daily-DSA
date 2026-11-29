@@ -853,3 +853,6 @@
 ### Day-364: Count Edges in Graph (https://www.geeksforgeeks.org/problems/count-number-of-edges-in-an-undirected-graph/1)
 
 ### Day-365: Longest Consecutive Sequence (https://leetcode.com/problems/longest-consecutive-sequence/description/)
+
+### Day-366: Count Valid K-Distance Strings ()
+###          Find the Mirror Exception ()
