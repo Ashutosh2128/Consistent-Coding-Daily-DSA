@@ -856,3 +856,5 @@
 
 ### Day-366: Count Valid K-Distance Strings ()
 ###          Find the Mirror Exception ()
+
+### Day-367: Count Inversions (https://www.geeksforgeeks.org/problems/inversion-of-array-1587115620/1)
