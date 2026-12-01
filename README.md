@@ -858,3 +858,7 @@
 ###          Find the Mirror Exception ()
 
 ### Day-367: Count Inversions (https://www.geeksforgeeks.org/problems/inversion-of-array-1587115620/1)
+
+### Day-368: House Robber II (https://leetcode.com/problems/house-robber-ii/description/?utm=codolio)
+###          Balanced Binary Tree (https://leetcode.com/problems/balanced-binary-tree/description/?utm=codolio)
+###          Min Cost Climbing Stairs (https://leetcode.com/problems/min-cost-climbing-stairs/description/?utm=codolio)
