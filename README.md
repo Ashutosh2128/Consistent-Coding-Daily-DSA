@@ -862,3 +862,9 @@
 ### Day-368: House Robber II (https://leetcode.com/problems/house-robber-ii/description/?utm=codolio)
 ###          Balanced Binary Tree (https://leetcode.com/problems/balanced-binary-tree/description/?utm=codolio)
 ###          Min Cost Climbing Stairs (https://leetcode.com/problems/min-cost-climbing-stairs/description/?utm=codolio)
+
+### Day-369: Longest Increasing Path in a Matrix (https://leetcode.com/problems/longest-increasing-path-in-a-matrix/description/?utm=codolio)
+###          Merge Intervals (https://leetcode.com/problems/merge-intervals/)
+###          Longest Common Subsequence (https://leetcode.com/problems/longest-common-subsequence/)
+###          Palindromic Substrings (https://leetcode.com/problems/palindromic-substrings/)
+###          Count Primes (https://leetcode.com/problems/count-primes/)
