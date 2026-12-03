@@ -868,3 +868,6 @@
 ###          Longest Common Subsequence (https://leetcode.com/problems/longest-common-subsequence/)
 ###          Palindromic Substrings (https://leetcode.com/problems/palindromic-substrings/)
 ###          Count Primes (https://leetcode.com/problems/count-primes/)
+
+### Day-370: Edit Distance (https://leetcode.com/problems/edit-distance/description/?utm=codolio)
+###          Target Sum (https://leetcode.com/problems/target-sum/description/?utm=codolio)
