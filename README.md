@@ -871,3 +871,6 @@
 
 ### Day-370: Edit Distance (https://leetcode.com/problems/edit-distance/description/?utm=codolio)
 ###          Target Sum (https://leetcode.com/problems/target-sum/description/?utm=codolio)
+
+### Day-371: Coin Change II (https://leetcode.com/problems/coin-change-ii/description/?utm=codolio)
+###          Unique Paths (https://leetcode.com/problems/unique-paths/description/?utm=codolio)
