@@ -874,3 +874,10 @@
 
 ### Day-371: Coin Change II (https://leetcode.com/problems/coin-change-ii/description/?utm=codolio)
 ###          Unique Paths (https://leetcode.com/problems/unique-paths/description/?utm=codolio)
+
+### Day-372: Jump Game (https://leetcode.com/problems/jump-game/description/)
+###          Jump Game II (https://leetcode.com/problems/jump-game-ii/description/)
+###          Longest Palindromic Substring (https://leetcode.com/problems/longest-palindromic-substring/description/?utm=codolio)
+###          Climbing Stairs (https://leetcode.com/problems/climbing-stairs/?utm=codolio)
+###          Longest Repeating Character Replacement (https://leetcode.com/problems/longest-repeating-character-replacement/description/?utm=codolio)
+###          Resulting String After Adjacent Removals (https://leetcode.com/problems/resulting-string-after-adjacent-removals/description/?envType=daily-question&envId=2026-12-05)
