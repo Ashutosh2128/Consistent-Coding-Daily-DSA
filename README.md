@@ -881,3 +881,5 @@
 ###          Climbing Stairs (https://leetcode.com/problems/climbing-stairs/?utm=codolio)
 ###          Longest Repeating Character Replacement (https://leetcode.com/problems/longest-repeating-character-replacement/description/?utm=codolio)
 ###          Resulting String After Adjacent Removals (https://leetcode.com/problems/resulting-string-after-adjacent-removals/description/?envType=daily-question&envId=2026-12-05)
+###          Time Needed to Receive Candy ()
+###          Decrypt the Message ()
