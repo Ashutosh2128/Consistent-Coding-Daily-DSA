@@ -883,3 +883,8 @@
 ###          Resulting String After Adjacent Removals (https://leetcode.com/problems/resulting-string-after-adjacent-removals/description/?envType=daily-question&envId=2026-12-05)
 ###          Time Needed to Receive Candy ()
 ###          Decrypt the Message ()
+
+### Day-373: Split Linked List in Parts (https://leetcode.com/problems/split-linked-list-in-parts/)
+###          Minimum Number of Food Buckets to Feed the Hamsters (https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/description/?envType=daily-question&envId=2026-12-07)
+###          Palindrome Linked List (https://leetcode.com/problems/palindrome-linked-list/)
+###          K-Step Array Simulation (https://leetcode.com/problems/k-step-array-simulation/)
